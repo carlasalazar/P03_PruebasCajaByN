@@ -1,0 +1,15 @@
+{
+    "username": "sergio",
+    "password": "pass",
+    "carla1": "65c71e6531e2d83d8bf01be94d8d9121b824554fbb179bbb9b28f84387e885f2",
+    "andres": "b2152ad7dbb900ffbb5c50c2045241ad77c0809e9a60637dfb42dba7eb3d7935",
+    "carla": {
+        "correo": "cass2@.com",
+        "password": "16f01693b9312c90bd814d700fb31f4c28475af536c86db40247da8dee82d1dd"
+    },
+    "gay": {
+        "correo": "gaylejandro@gmail.com",
+        "password": "13484b1c3b62da1e5087466a23abcd83febb04d83731642e09693ec3e312c692"
+    },
+    "carla2": "fe9429e0903b6de04589ead0521e62ff42823e816bc16ba4cf6737911f63b96b"
+}
